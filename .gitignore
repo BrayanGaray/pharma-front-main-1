@@ -1,0 +1,11 @@
+﻿node_modules/
+dist/
+build/
+.cache/
+.vscode/
+.idea/
+.env
+.env.*
+npm-debug.log*
+yarn-.log
+pnpm-.log
